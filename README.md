@@ -25,9 +25,10 @@ Overview:
 
 Supported tags and respective `Dockerfile` links:
 
+- `4.4` [_(Dockerfile)_]
 - `4.3` [_(Dockerfile)_]
 - `4.2` [_(Dockerfile)_]
-- image revision tags in the form `4.3-rN` or `4.2-rN` [_(Dockerfile)_]
+- image revision tags in the form `4.4-rN`, `4.3-rN`, or `4.2-rN` [_(Dockerfile)_]
 
 All images built for `linux/amd64` and `linux/arm64`
 

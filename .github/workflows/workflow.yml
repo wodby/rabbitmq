@@ -18,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  RABBITMQ44: '4.4.1'
   RABBITMQ43: '4.3.8'
   RABBITMQ42: '4.2.9'
 
@@ -31,6 +32,7 @@ jobs:
         run: |
           cat << 'EOF' > versions.json
           [
+            {"key": "rabbitmq44", "version": "${{ env.RABBITMQ44 }}"},
             {"key": "rabbitmq43", "version": "${{ env.RABBITMQ43 }}"},
             {"key": "rabbitmq42", "version": "${{ env.RABBITMQ42 }}"}
           ]
