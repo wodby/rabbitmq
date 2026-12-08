@@ -4,6 +4,19 @@
   "versions": [
     {
       "version": {
+        "env": "RABBITMQ44"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}"
+          ],
+          "full": "{version}"
+        }
+      ]
+    },
+    {
+      "version": {
         "env": "RABBITMQ43"
       },
       "variants": [
