@@ -19,7 +19,7 @@ concurrency:
 
 env:
   RABBITMQ44: '4.4.2'
-  RABBITMQ43: '4.3.8'
+  RABBITMQ43: '4.3.9'
   RABBITMQ42: '4.2.9'
 
 jobs:
